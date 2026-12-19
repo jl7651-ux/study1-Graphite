@@ -1,0 +1,12 @@
+pyspark==3.5.3
+graphframes-py==0.12.3
+pandas
+pyarrow
+jupyter
+nbformat
+openai
+anthropic
+scikit-learn
+matplotlib
+seaborn
+huggingface_hub
