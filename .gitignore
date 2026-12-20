@@ -1,0 +1,11 @@
+data/raw/
+data/processed/
+data/checkpoints/
+data/output/
+*.pyc
+__pycache__/
+.ipynb_checkpoints/
+.venv/
+.env
+*.parquet
+.DS_Store
