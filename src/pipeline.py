@@ -190,8 +190,8 @@ def propagate_depth(spark: SparkSession, graph, vertices: DataFrame) -> DataFram
             ),
         )
         agg = g.aggregateMessages(
-            aggCol=[F.first("msg").alias("msg")],
-            sendToDst=[send.alias("msg")],
+            aggCol=F.first("msg").alias("msg"),
+            sendToDst=send.alias("msg"),
         )
         updated = (
             g.vertices.join(agg, on="id", how="left")
